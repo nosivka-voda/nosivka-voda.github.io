@@ -2,24 +2,33 @@
 <html lang="uk">
 <head>
   <meta charset="UTF-8">
-  <title>КП «Носівка-Комунальник» — Перехід до кабінету...</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>КП «Носівка-Комунальник» — Кабінет абонента</title>
+  <meta name="apple-mobile-web-app-title" content="Носівка-Вода">
+  <meta name="application-name" content="Носівка-Вода">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#0066cc">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; overflow: hidden; background: #f4f7fa; }
+    iframe {
+      position: fixed;
+      top: -36px;
+      left: 0;
+      width: 100%;
+      height: calc(100% + 36px);
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <iframe id="appFrame" allow="camera"></iframe>
   <script>
-    var targetUrl = "https://" + "script.google.com" + "/macros/s/" +
+    var scriptUrl = "https://" + "script.google.com" + "/macros/s/" +
       "AKfycbyhmXAdEiq12lDkQvUQD47fXubXJ1QYIBsY0Tw7tKd40K9uernnOkQ7X5aQx8roz8K9" +
       "/exec";
-    
-    window.location.replace(targetUrl);
-  </script>
-</head>
-<body style="font-family: sans-serif; text-align: center; padding-top: 50px; background: #f4f7fa; color: #1f2937;">
-  <p>Завантаження кабінету абонента КП «Носівка-Комунальник»...</p>
-  <p>
-    <a id="manualLink" href="#" style="color: #0066cc; font-weight: bold;">
-      Натисніть сюди, якщо перехід не відбувся автоматично
-    </a>
-  </p>
-  <script>
-    document.getElementById("manualLink").href = targetUrl;
+    document.getElementById("appFrame").src = scriptUrl;
   </script>
 </body>
 </html>
